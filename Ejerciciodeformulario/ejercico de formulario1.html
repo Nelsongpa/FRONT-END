@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formlario css</title>
+    <link rel="stylesheet" href="formulariocss.css">
+</head>
+
+
+<body>
+    <header>
+        <h1>formulario css</h1>
+    </header>
+    
+    <h2>formulario</h2>
+    <form>
+        <label>Nombre:
+            <input type="text">
+        </label>
+        <br><br>
+        <input type="submit" value="enviar">
+    </form>
+    <hr>
+    <br>
+    <h2>formulario sencillo pero con diferentes entradas</h2>
+    <form>
+        <label>Email:
+            <input type="email">
+        </label>
+        <br><br>
+        <label>contraseña
+            <input type="password">
+        </label>
+        <br><br>
+        <label>fecha de nacimiento
+            <input type="date">
+        </label>
+        <br><br>
+
+        <input type="submit" value="enviar">
+        <hr><br>
+
+    </form>
+    <h2>formulario con selecion y radio buttons</h2>
+    <form action="">
+        <fieldset>
+            <legend>genero</legend>
+            <label>Masculino
+                <input type="radio" value="masculino">
+            </label>
+            <label for="">femenino
+                <input type="radio" value="fememino">
+            </label>
+
+            <label for="">otro
+                <input type="radio" value="otro">
+            </label>
+
+        </fieldset>
+        <fieldset>
+            <legend>pais</legend>
+            <option name="" id="">
+                <option value="uy">uruguay</option>
+                <option value="ar">argentina</option>
+                <option value="br">barsil</option>
+            </option>
+        </fieldset>
+        <br>
+        <input type="submit" value="enviar">
+    </form>
+    <hr><br>
+
+    <h2>folrmulario con casillas de verificacion</h2>
+    <form>
+        <fieldset>
+            <legend>deporte</legend>
+            <label for="">deporte
+                <input type="checkbox" value="deporte">
+
+            </label>
+            <br>
+            <label for="">musica</label>
+            <input type="checkbox" value="musica">
+            <br>
+            <label for="">peliculas
+                <input type="checkbox" value="peliculas">
+            </label>
+
+        </fieldset>
+
+        <input type="submit" value="enviar">
+    </form>
+
+    <br>
+    <hr>
+
+    <h2>formulario con validacion</h2>
+    <form>
+        <label for="">nombre de usuario</label>
+        <input type="text" required>
+        <br>
+        <label for="">email:
+            <input type="Email" requeired>
+        </label>
+        <br>
+
+        <label for="">Edad
+            <input type="number" min="18" max="100" required>
+            <br>
+        </label>
+        <input type="submit" value="enviar">
+
+    </form>
+
+</body>
+
+</html>

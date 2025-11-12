@@ -1,0 +1,21 @@
+
+.mititulo{
+    text-align: center;
+    background-color: rgb(30, 127, 43);
+}
+.custom-navbar{
+    background-color: rgb(15, 141, 30) !important;
+}
+.custom-navbar .nav-link{
+    color: yellow!important;
+    margin-right: 15px !important;
+}
+.custom-navbar .nav-link:hover{
+    color: aliceblue!important;
+    background-color: blue;
+}
+body{
+    color: blue;
+}
+
+

@@ -1,0 +1,38 @@
+header {
+    padding: 15px;
+    background-color:   rgb(112, 10, 58);
+    color: white;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+footer {
+    padding: 15px;
+    background-color: rgb(112,10,58);
+    color: rgb(246, 241, 241);
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+section {
+    background-color: rgb(238, 177, 144);
+    text-align: center;
+}
+
+article {
+    color: rgb(39, 39, 39);
+}
+
+hr {
+    border: 1px solid #033660;
+}
+
+a {
+    color: black;
+}
+main{
+    background-color: rgb(238, 177, 144);
+
+}
+
+

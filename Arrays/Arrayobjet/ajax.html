@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+<title>Pronóstico del clima</title>
+
+<script
+src="https://code.jquery.com/jquery-3.4.1.min.js"
+integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo="
+crossorigin="anonymous"></script>
+
+<script>
+$(document).ready(function(){
+
+  $("#btnConsulta").on("click", function () {
+    try {
+      var miciudad = $("#txtCiudad").val();
+      var mipais = $("#sel_paises").val();
+
+      if (!miciudad) {
+        throw new Error("Favor de ingresar la ciudad");
+      }
+      if (!mipais) {
+        throw new Error("Favor seleccione el país");
+      }
+
+      // API de OpenWeatherMap
+      let apiKey = "5c822a910d27633d6739ee75c40859c2";
+      var url = "https://api.openweathermap.org/data/2.5/weather?appid=" + apiKey +
+                "&lang=es&units=metric&q=" + miciudad + "," + mipais;
+
+      // Petición AJAX
+      $.ajax({
+        url: url,
+        type: "GET",
+        dataType: "json",
+        success: function(respuesta) {
+          console.log(respuesta);
+          console.log("Temperatura actual " + respuesta.main.temp);
+
+          $("#resultado_pronostico").text(
+            "Temperatura: " + respuesta.main.temp + " °C | " +
+            "Mín: " + respuesta.main.temp_min + " °C | " +
+            "Máx: " + respuesta.main.temp_max + " °C | " +
+            "Clima: " + respuesta.weather[0].main + " (" + respuesta.weather[0].description + ")"
+          );
+
+          var icono = respuesta.weather[0].icon;
+          var urlIcono = "https://openweathermap.org/img/w/" + icono + ".png";
+
+          $("#resultado_pronostico").append("<p><img src='" + urlIcono + "'></p>");
+        },
+        error: function(xml, status, error) {
+          $("#resultado_pronostico").text("Error: " + error);
+        }
+      });
+
+    } catch (e) {
+      alert(e.message);
+    }
+  });
+
+});
+</script>
+
+</head>
+<body>
+<main>
+<section>
+  <h1>Pronóstico diario</h1>
+
+  <label>Ciudad:
+    <input type="text" id="txtCiudad" placeholder="Ej: Montevideo">
+  </label>
+
+  <label>País:
+    <select id="sel_paises">
+      <option value="">Seleccione...</option>
+      <option value="uy">Uruguay</option>
+      <option value="ar">Argentina</option>
+      <option value="br">Brasil</option>
+      <option value="ve">Venezuela</option>
+    </select>
+  </label>
+
+  <input type="button" id="btnConsulta" value="Consultar">
+</section>
+
+<section>
+  <h2>Respuesta del servidor</h2>
+  <p id="resultado_pronostico"></p>
+</section>
+</main>
+</body>
+</html>

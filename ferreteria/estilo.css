@@ -1,0 +1,13 @@
+header{
+background-color: rgb(37, 122, 197);
+}
+main{
+    background-color: blueviolet;
+}
+header .col{
+    background-color: brown;
+}
+header article{
+    border: 2px solid ;
+    background-color: yellow;
+}

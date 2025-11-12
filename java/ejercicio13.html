@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h3>ejercicio13</h3>
+
+    <p>📌 Ejercicio propuesto:
+Una tienda vende computadoras con el siguiente plan de pagos:
+
+Si el cliente paga de contado, recibe un descuento del 10% sobre el costo total.
+
+Si el cliente paga en 12 cuotas, no recibe descuento, pero debe pagar un interés del 15% sobre el precio final.
+
+Si el cliente paga en 24 cuotas, el interés será del 25% sobre el precio final.
+
+👉 El programa debe pedir el costo de la computadora y la forma de pago (contado, 12 cuotas o 24 cuotas).
+👉 Luego debe mostrar:
+
+El monto total a pagar.
+
+El valor de cada cuota (si corresponde).</p>
+
+<br><br>
+
+    <h3>VENTA DE PC</h3>
+
+    <label for="">consto de computadora:
+        <select name="precios" id="precios">
+        <option value="600">SAMSUM-600$</option>
+        <option value="350">LENOVO-350$</option>
+        <option value="560">APPEL-560$</option>
+        <option value="700">ASSUS-700$</option>
+        <option value="830">SAMSUM-830$</option>
+        </select>
+    </label>
+
+    <br><br>
+
+     <label for="fomraP">Formas de pago:
+    <select name="fomraP" id="fomraP">
+        <option value="chi">Contado</option>
+        <option value="doc">12 cuotas</option>
+        <option value="vein">24 cuotas</option>
+    </select>
+</label>
+
+
+   
+<br><br><br>
+    <button id="contisacion">cotiza</button>
+
+    <p id="resultado"></p>
+    
+    <script src="java1/jquery-3.7.1.js"></script>
+    <script src="ejercicio13.js"></script>
+</body>
+</html>

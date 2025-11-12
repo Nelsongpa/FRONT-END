@@ -1,0 +1,86 @@
+
+
+.encabezado{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(244, 244, 79);
+    padding: 10px 20px;
+    flex-direction: row ;
+
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+
+}
+.logo2{
+   height: 60px; 
+   margin: rig 10px;
+}
+
+
+.menu{
+    width:150px ;
+}
+
+.menu ul{
+    list-style-type: none;
+    text-align: center;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a{
+    background-color: rgb(244, 244, 79);
+    display: block;
+    padding: 5px;
+    color: black;
+    text-decoration: none;
+    margin: 1px;
+
+
+}
+nav ul li a:hover{
+    background-color: rgb(22, 22, 22);
+    color: aliceblue;
+
+}
+ .cuadro{
+    display: flex;
+    flex-direction: row;
+ }
+ .caja{
+    background-color:rgb(244, 244, 79);
+    width: 500px;
+    padding: 20px;
+    margin: 5px;
+    color: black;
+    border-radius: 20px; 
+ }
+fieldset{
+    background-color: aliceblue;
+}
+
+input[type="submit"]{
+    background-color: yellow;
+    color: black;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+
+}
+input[type="submit"]:hover{
+    background-color: black;
+    color: aliceblue;
+    border: none;
+}
+html{
+    background-color: antiquewhite;
+}
+p{
+    text-align: center;
+}

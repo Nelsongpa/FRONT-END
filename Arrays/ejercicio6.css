@@ -1,0 +1,13 @@
+body{
+    background-color: rgb(69, 119, 156);
+}
+
+#miniatura img{
+    cursor: pointer; /* para que se vea clickeable */
+  transition: transform 0.2s; /* efecto al pasar el mouse */
+}
+
+#miniatura img:hover{
+     transform: scale(1.1); /* aumenta la miniatura al pasar el mouse */
+
+}
